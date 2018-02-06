@@ -1,3 +1,5 @@
+# Database-only tests
+
 <table>
  <col>
  <col>
@@ -61,6 +63,64 @@
  </tr>
  <tr>
   <td>Npgsql async</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+</table>
+
+# Web database tests
+
+<table>
+ <col>
+ <col>
+ <col span="4">
+ <tr>
+  <td></td>
+  <td></td>
+  <td colspan="4" align="middle">Threads</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td></td>
+  <td>64</td>
+  <td>96</td>
+  <td>128</td>
+  <td>256</td>
+ </tr>
+ <tr>
+  <td rowspan="3" align="middle">Windows</td>
+  <td>Npgsql async</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Npgsql sync</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Peregrine (async)</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td rowspan="4">Linux</td>
+  <td>Npgsql async</td>
+  <td>99495</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Npgsql sync</td>
   <td></td>
   <td></td>
   <td></td>
