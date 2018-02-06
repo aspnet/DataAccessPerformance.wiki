@@ -2,4 +2,4 @@ Welcome to the DataAccessPerformance wiki!
 
 We will collect here some notes about our learnings.
 
-Here are the [latest benchmark figures](latest-benchmarks).
+Here are the [latest benchmark figures](Latest-benchmark-figures).
