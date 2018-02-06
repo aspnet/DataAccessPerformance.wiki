@@ -94,8 +94,8 @@
   <td>Npgsql async</td>
   <td>123284/91</td>
   <td>124532/91</td>
-  <td></td>
-  <td></td>
+  <td>124683/91</td>
+  <td>123890/91</td>
  </tr>
  <tr>
   <td>Npgsql sync</td>
