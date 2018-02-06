@@ -116,8 +116,8 @@
   <td>Npgsql async</td>
   <td>99495</td>
   <td>93808</td>
-  <td></td>
-  <td></td>
+  <td>100055</td>
+  <td>98615</td>
  </tr>
  <tr>
   <td>Npgsql sync</td>
@@ -141,3 +141,8 @@ All benchmarks on the physical machines, against external database, for 2 minute
 Npgsql used perfhacks branch, bec42649e324bd39331b33e30d6800d45a1818f8.
 
 Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads. 32GB DDR4.
+
+Linux web cmdline:
+```
+dotnet.exe run --server "http://asp-perf-lin:5001" --client "http://asp-perf-load:5002" --jobs ../Benchmarks/benchmarks.html.json -n DbFortunesRaw --database PostgreSql --webHost KestrelSockets --repository "https://github.com/roji/benchmarks@perfhacks" --duration 120 --clientThreads 256
+```
