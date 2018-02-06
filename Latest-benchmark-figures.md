@@ -19,7 +19,7 @@
  </tr>
  <tr>
   <td rowspan="4" align="middle">Windows</td>
-  <td>JDBC</td>
+  <td>JDBC (sync)</td>
   <td>109358</td>
   <td>121188</td>
   <td>123782</td>
