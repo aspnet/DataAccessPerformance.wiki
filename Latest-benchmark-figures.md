@@ -1,4 +1,4 @@
-# Database-only tests
+# PostgreSQL Database-only tests
 
 <table>
  <col>
