@@ -121,7 +121,7 @@
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td>38105</td>
+  <td></td>
   <td></td>
   <td></td>
   <td></td>
