@@ -92,8 +92,8 @@
  <tr>
   <td rowspan="3" align="middle">Windows</td>
   <td>Npgsql async</td>
-  <td></td>
-  <td></td>
+  <td>123284/91</td>
+  <td>124532/91</td>
   <td></td>
   <td></td>
  </tr>
@@ -121,7 +121,7 @@
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td></td>
+  <td>38105</td>
   <td></td>
   <td></td>
   <td></td>
