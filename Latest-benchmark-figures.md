@@ -115,7 +115,7 @@
   <td rowspan="4">Linux</td>
   <td>Npgsql async</td>
   <td>99495</td>
-  <td></td>
+  <td>93808</td>
   <td></td>
   <td></td>
  </tr>
@@ -126,4 +126,18 @@
   <td></td>
   <td></td>
  </tr>
+ <tr>
+  <td>Peregrine (async)</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
 </table>
+
+# Benchmark details
+
+All benchmarks on the physical machines, against external database, for 2 minutes.
+Npgsql used perfhacks branch, bec42649e324bd39331b33e30d6800d45a1818f8.
+
+Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads. 32GB DDR4.
