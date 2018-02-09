@@ -20,46 +20,46 @@
  <tr>
   <td rowspan="4" align="middle">Windows</td>
   <td>JDBC (sync)</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>109358</td>
+  <td>121188</td>
+  <td>123782</td>
+  <td>124397</td>
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>104719</td>
+  <td>97986</td>
+  <td>91940</td>
+  <td>63892</td>
  </tr>
  <tr>
   <td>Npgsql async</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>108204</td>
+  <td>108894</td>
+  <td>111277</td>
+  <td>100632</td>
  </tr>
  <tr>
   <td>Peregrine (async)</td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>113204</td>
+  <td>117263</td>
+  <td>120179</td>
   <td></td>
  </tr>
  <tr>
   <td rowspan="3">Linux</td>
   <td>JDBC</td>
-  <td>169215</td>
-  <td>168795</td>
-  <td>168608</td>
-  <td>164875</td>
+  <td>118588</td>
+  <td>122036</td>
+  <td>122778</td>
+  <td>123125</td>
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td>48930</td>
-  <td>24064</td>
-  <td>14218</td>
-  <td>8948</td>
+  <td>64249</td>
+  <td>33630</td>
+  <td>28246</td>
+  <td></td>
  </tr>
  <tr>
   <td>Npgsql async</td>
