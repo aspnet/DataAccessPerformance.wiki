@@ -1,5 +1,7 @@
 # Database-only tests
 
+! The database-only tests were run without using the private networking link, so all numbers are lower than they should be (explaining why web is faster than db)
+
 <table>
  <col>
  <col>
