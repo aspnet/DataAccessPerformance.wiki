@@ -49,8 +49,8 @@
  <tr>
   <td rowspan="3">Linux</td>
   <td>JDBC</td>
-  <td></td>
-  <td></td>
+  <td>169215</td>
+  <td>168795</td>
   <td></td>
   <td></td>
  </tr>
@@ -142,6 +142,11 @@ Npgsql used perfhacks branch, bec42649e324bd39331b33e30d6800d45a1818f8.
 
 Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads. 32GB DDR4.
 
+# Running the database-only tests
+
+Linux JDBC:
+1. ssh to asp-perf-lin
+2. 
 Linux web cmdline:
 ```
 dotnet.exe run --server "http://asp-perf-lin:5001" --client "http://asp-perf-load:5002" --jobs ../Benchmarks/benchmarks.html.json -n DbFortunesRaw --database PostgreSql --webHost KestrelSockets --repository "https://github.com/roji/benchmarks@perfhacks" --duration 120 --clientThreads 256
