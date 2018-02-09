@@ -51,8 +51,8 @@
   <td>JDBC</td>
   <td>169215</td>
   <td>168795</td>
-  <td></td>
-  <td></td>
+  <td>168608</td>
+  <td>164875</td>
  </tr>
  <tr>
   <td>Npgsql sync</td>
