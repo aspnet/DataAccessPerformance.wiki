@@ -146,7 +146,12 @@ Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads
 
 Linux JDBC:
 1. ssh to asp-perf-lin
-2. 
+2. If you need to build, cd to ~/roji/jdbc, the Dockerfile and benchmarking app are here.
+3. docker run -it java
+4. /JdbcPerfTest/out/production
+5. java -cp /JdbcPerfTest/out/production/jdbc-perf-test:../../lib/HikariCP-2.7.6.jar:../../lib/slf4j-api-1.7.25.jar:../../lib/p
+ostgresql-42.2.1.jar com.company.Main "jdbc:postgresql://10.0.0.103/hello_world?user=benchmarkdbuser&password=****" <threads> <seconds>
+
 Linux web cmdline:
 ```
 dotnet.exe run --server "http://asp-perf-lin:5001" --client "http://asp-perf-load:5002" --jobs ../Benchmarks/benchmarks.html.json -n DbFortunesRaw --database PostgreSql --webHost KestrelSockets --repository "https://github.com/roji/benchmarks@perfhacks" --duration 120 --clientThreads 256
