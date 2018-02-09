@@ -56,10 +56,10 @@
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>48930</td>
+  <td>24064</td>
+  <td>14218</td>
+  <td>8948</td>
  </tr>
  <tr>
   <td>Npgsql async</td>
