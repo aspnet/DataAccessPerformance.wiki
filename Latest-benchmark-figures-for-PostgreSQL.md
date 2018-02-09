@@ -145,12 +145,20 @@ Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads
 # Running the database-only tests
 
 Linux JDBC:
+
 1. ssh to aspnet@asp-perf-lin
 2. If you need to build, cd to ~/roji/jdbc, the Dockerfile and benchmarking app are here.
 3. docker run -it java
 4. /JdbcPerfTest/out/production
 5. java -cp /JdbcPerfTest/out/production/jdbc-perf-test:../../lib/HikariCP-2.7.6.jar:../../lib/slf4j-api-1.7.25.jar:../../lib/p
 ostgresql-42.2.1.jar com.company.Main "jdbc:postgresql://10.0.0.103/hello_world?user=benchmarkdbuser&password=****" <threads> <seconds>
+
+Linux ADO:
+1. ssh to aspnet@asp-perf-lin
+2. If you need to build, cd to ~/roji/ado, the Dockerfile and benchmarking app are here.
+3. docker run -t roji-ado
+4. cd /AdoPerfTest/ado-perf-test
+5. dotnet run -c Release "Server=10.0.0.103;Database=hello_world;User Id=benchmarkdbuser;Password=*****;Maximum Pool Size=1024;NoResetOnClose=true" <threads> <seconds> <sync or async>
 
 Linux web cmdline:
 ```
