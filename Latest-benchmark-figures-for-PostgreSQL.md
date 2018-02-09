@@ -145,7 +145,7 @@ Machines are physical Intel Xeon E5-1650 @ 3.50Ghz, 6 physical cores, 12 threads
 # Running the database-only tests
 
 Linux JDBC:
-1. ssh to asp-perf-lin
+1. ssh to aspnet@asp-perf-lin
 2. If you need to build, cd to ~/roji/jdbc, the Dockerfile and benchmarking app are here.
 3. docker run -it java
 4. /JdbcPerfTest/out/production
