@@ -121,10 +121,10 @@
  </tr>
  <tr>
   <td>Npgsql sync</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>51444</td>
+  <td>18746</td>
+  <td>6883</td>
+  <td>638</td>
  </tr>
  <tr>
   <td>Peregrine (async)</td>
